@@ -50,11 +50,10 @@ import java.util.UUID;
 
 @Mixin(TrialSpawnerStateData.class)
 public abstract class TrialSpawnerStateDataMixin implements VPTrialSpawnerStateData {
-    @Shadow
-    private Optional<ResourceKey<LootTable>> ejectingLootTable;
     @Unique
     @NonNull
     @Getter
+    @Setter
     private Optional<Integer> trialOmenLevel = Optional.empty();
 
     @ModifyArg(method = "transformBadOmenIntoTrialOmen", at = @At(value = "INVOKE",
@@ -78,7 +77,6 @@ public abstract class TrialSpawnerStateDataMixin implements VPTrialSpawnerStateD
 
     @Inject(method = "reset", at = @At("TAIL"))
     private void reset(CallbackInfo ci) {
-        ejectingLootTable = Optional.empty();
         trialOmenLevel = Optional.empty();
     }
 

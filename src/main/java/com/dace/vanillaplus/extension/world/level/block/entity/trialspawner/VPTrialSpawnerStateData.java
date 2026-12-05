@@ -22,6 +22,11 @@ public interface VPTrialSpawnerStateData extends VPMixin<TrialSpawnerStateData> 
     Optional<Integer> getTrialOmenLevel();
 
     /**
+     * @param trialOmenLevel 시련 징조 레벨
+     */
+    void setTrialOmenLevel(@NonNull Optional<Integer> trialOmenLevel);
+
+    /**
      * {@link TrialSpawnerStateData.Packed}를 확장하는 인터페이스.
      */
     interface Packed extends VPMixin<TrialSpawnerStateData.Packed> {
