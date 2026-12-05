@@ -17,6 +17,7 @@ import net.minecraft.world.level.storage.loot.LootContext;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
 import net.minecraft.world.level.storage.loot.providers.number.NumberProvider;
 
+import javax.annotation.Nullable;
 import java.util.Optional;
 
 /**
@@ -31,36 +32,40 @@ public record BadOmenLevelProvider(@NonNull LevelBasedValue amount) implements N
             .apply(instance, BadOmenLevelProvider::new));
 
     /**
-     * 지정한 엔티티의 습격 징조 레벨을 반환한다.
+     * 지정한 블록 위치의 흉조 레벨을 반환한다.
      *
-     * @param entity 엔티티
-     * @return 습격 징조 레벨
+     * @param serverLevel 월드
+     * @param blockPos    블록 위치
+     * @return 흉조 레벨
      */
     @NonNull
-    private static Optional<Integer> getRaidOmenLevel(@NonNull Entity entity) {
-        if (!(entity instanceof Raider raider))
-            return Optional.empty();
-
-        Raid raid = raider.getCurrentRaid();
-        return raid != null && raid.isActive() ? Optional.of(raid.getRaidOmenLevel()) : Optional.empty();
+    private static Optional<Integer> getBadOmenLevel(@NonNull ServerLevel serverLevel, @NonNull BlockPos blockPos) {
+        return serverLevel.getBlockEntity(blockPos) instanceof TrialSpawnerBlockEntity trialSpawnerBlockEntity
+                ? VPTrialSpawnerStateData.cast(trialSpawnerBlockEntity.getTrialSpawner().getStateData()).getTrialOmenLevel()
+                : Optional.empty();
     }
 
     /**
-     * 지정한 엔티티의 시련 징조 레벨을 반환한다.
+     * 지정한 엔티티의 흉조 레벨을 반환한다.
      *
      * @param serverLevel 월드
      * @param entity      엔티티
-     * @return 시련 징조 레벨
+     * @return 흉조 레벨
      */
     @NonNull
-    private static Optional<Integer> getTrialOmenLevel(@NonNull ServerLevel serverLevel, @NonNull Entity entity) {
+    private static Optional<Integer> getBadOmenLevel(@NonNull ServerLevel serverLevel, @Nullable Entity entity) {
         if (!(entity instanceof Mob mob))
             return Optional.empty();
 
+        if (mob instanceof Raider raider) {
+            Raid raid = raider.getCurrentRaid();
+
+            if (raid != null && raid.isActive())
+                return Optional.of(raid.getRaidOmenLevel());
+        }
+
         BlockPos blockPos = VPMob.cast(mob).getTrialSpawnerPos();
-        return blockPos != null && serverLevel.getBlockEntity(blockPos) instanceof TrialSpawnerBlockEntity trialSpawnerBlockEntity
-                ? VPTrialSpawnerStateData.cast(trialSpawnerBlockEntity.getTrialSpawner().getStateData()).getTrialOmenLevel()
-                : Optional.empty();
+        return blockPos != null ? getBadOmenLevel(serverLevel, blockPos) : Optional.empty();
     }
 
     @Override
@@ -71,7 +76,11 @@ public record BadOmenLevelProvider(@NonNull LevelBasedValue amount) implements N
 
     @Override
     public float getFloat(@NonNull LootContext context) {
-        Entity entity = context.getParameter(LootContextParams.THIS_ENTITY);
-        return getRaidOmenLevel(entity).or(() -> getTrialOmenLevel(context.getLevel(), entity)).map(amount::calculate).orElse(0F);
+        ServerLevel serverLevel = context.getLevel();
+
+        return getBadOmenLevel(serverLevel, BlockPos.containing(context.getParameter(LootContextParams.ORIGIN)))
+                .or(() -> getBadOmenLevel(serverLevel, context.getOptionalParameter(LootContextParams.THIS_ENTITY)))
+                .map(amount::calculate)
+                .orElse(0F);
     }
 }
