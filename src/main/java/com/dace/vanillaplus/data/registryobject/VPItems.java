@@ -29,6 +29,7 @@ public final class VPItems {
             .stacksTo(3)
             .component(DataComponents.CONSUMABLE, Consumables.defaultDrink().onConsume(ClearAllStatusEffectsConsumeEffect.INSTANCE).build()));
     public static final RegistryObject<Item> SULFUR_POWDER = create("sulfur_powder", new Item.Properties(), SulfurPowderItem::new);
+    public static final RegistryObject<Item> OMINOUS_TRIAL_KEY_FRAGMENT = create("ominous_trial_key_fragment", new Item.Properties());
 
     @NonNull
     private static RegistryObject<Item> create(@NonNull String name, @NonNull Item.Properties properties,

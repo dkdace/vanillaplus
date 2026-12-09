@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "vanillaplus:ominous_trial_key_fragment",
+    "K": "minecraft:trial_key"
+  },
+  "pattern": [
+    "###",
+    "#K#",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:ominous_trial_key"
+  }
+}
