@@ -5,18 +5,13 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:guster_banner_pattern",
-          "weight": 9
+          "name": "minecraft:flow_armor_trim_smithing_template",
+          "weight": 3
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:flow_banner_pattern",
-          "weight": 9
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:music_disc_precipice",
-          "weight": 9
+          "name": "minecraft:bolt_armor_trim_smithing_template",
+          "weight": 3
         },
         {
           "type": "minecraft:item",
@@ -30,17 +25,17 @@
             }
           ],
           "name": "minecraft:book",
-          "weight": 9
+          "weight": 6
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:flow_armor_trim_smithing_template",
-          "weight": 8
+          "name": "minecraft:music_disc_precipice",
+          "weight": 4
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:bolt_armor_trim_smithing_template",
-          "weight": 8
+          "name": "minecraft:enchanted_golden_apple",
+          "weight": 4
         },
         {
           "type": "minecraft:item",
@@ -55,7 +50,7 @@
             }
           ],
           "name": "minecraft:trident",
-          "weight": 8
+          "weight": 4
         }
       ],
       "rolls": 1.0

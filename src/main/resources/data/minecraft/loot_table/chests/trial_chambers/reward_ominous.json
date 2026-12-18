@@ -29,6 +29,21 @@
       "entries": [
         {
           "type": "minecraft:loot_table",
+          "value": "minecraft:chests/trial_chambers/reward_ominous_rare",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "minecraft:chests/trial_chambers/reward_ominous_common",
+          "weight": 3
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
           "value": "minecraft:chests/trial_chambers/reward_ominous_common"
         }
       ],

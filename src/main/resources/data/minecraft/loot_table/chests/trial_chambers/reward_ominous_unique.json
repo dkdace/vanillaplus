@@ -5,23 +5,18 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:flow_armor_trim_smithing_template",
-          "weight": 9
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:bolt_armor_trim_smithing_template",
-          "weight": 9
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:music_disc_creator",
-          "weight": 9
+          "weight": 6
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:mojang_banner_pattern",
-          "weight": 9
+          "name": "minecraft:guster_banner_pattern",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:flow_banner_pattern",
+          "weight": 3
         },
         {
           "type": "minecraft:item",
@@ -34,7 +29,7 @@
             }
           ],
           "name": "minecraft:book",
-          "weight": 4
+          "weight": 2
         },
         {
           "type": "minecraft:item",
@@ -47,7 +42,7 @@
             }
           ],
           "name": "minecraft:book",
-          "weight": 4
+          "weight": 2
         },
         {
           "type": "minecraft:item",
@@ -63,12 +58,12 @@
             }
           ],
           "name": "minecraft:trident",
-          "weight": 8
+          "weight": 4
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:heavy_core",
-          "weight": 8
+          "weight": 4
         }
       ],
       "rolls": 1.0
