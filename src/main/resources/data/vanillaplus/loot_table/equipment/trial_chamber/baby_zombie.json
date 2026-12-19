@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:equipment",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "vanillaplus:equipment/trial_chamber/armor_zombie"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "vanillaplus:equipment/trial_chamber/melee_weapon"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "vanillaplus:equipment/trial_chamber/baby_zombie"
+}

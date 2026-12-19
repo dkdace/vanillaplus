@@ -5,7 +5,6 @@ import com.dace.vanillaplus.data.registryobject.EntityConfigComponentTypes;
 import com.dace.vanillaplus.data.registryobject.VPAttributes;
 import com.dace.vanillaplus.extension.world.effect.VPMobEffect;
 import com.dace.vanillaplus.extension.world.entity.VPLivingEntity;
-import com.dace.vanillaplus.extension.world.entity.VPMob;
 import com.dace.vanillaplus.extension.world.item.enchantment.VPEnchantment;
 import com.dace.vanillaplus.util.IdentifierUtil;
 import com.dace.vanillaplus.world.item.TridentConfig;
@@ -30,7 +29,10 @@ import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
-import net.minecraft.world.entity.*;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.ai.Brain;
 import net.minecraft.world.entity.ai.attributes.Attribute;
 import net.minecraft.world.entity.ai.attributes.AttributeMap;
@@ -168,6 +170,12 @@ public abstract class LivingEntityMixin<T extends LivingEntity> extends EntityMi
         return controller == null
                 ? speed
                 : (float) (speed * controller.getAttributeValue(VPAttributes.VEHICLE_SPEED_MULTIPLIER.getHolder().orElseThrow()));
+    }
+
+    @Override
+    protected void onSpawn() {
+        getConfigComponents().get(EntityConfigComponentTypes.MOB_EFFECTS).ifPresent(list ->
+                list.apply(getThis(), getThis()));
     }
 
     @Override

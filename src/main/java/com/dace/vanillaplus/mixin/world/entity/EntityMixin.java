@@ -44,6 +44,8 @@ public abstract class EntityMixin<T extends Entity> implements VPEntity<T> {
     @Final
     protected RandomSource random;
     @Unique
+    private boolean wasSpawned = false;
+    @Unique
     @Nullable
     private String allianceId;
 
@@ -114,15 +116,29 @@ public abstract class EntityMixin<T extends Entity> implements VPEntity<T> {
     public void thunderHit(ServerLevel level, LightningBolt lightningBolt) {
     }
 
+    @Unique
+    protected void onSpawn() {
+    }
+
     @Override
     @NonNull
     public final VPDataComponentMap getConfigComponents() {
         return VPEntityType.cast(getType()).getConfigComponents();
     }
 
+    @Inject(method = "onAddedToLevel", at = @At("TAIL"))
+    private void onAddedToLevel(CallbackInfo ci) {
+        if (wasSpawned)
+            return;
+
+        wasSpawned = true;
+        onSpawn();
+    }
+
     @Inject(method = "saveWithoutId", at = @At(value = "INVOKE",
             target = "Lnet/minecraft/world/entity/Entity;addAdditionalSaveData(Lnet/minecraft/world/level/storage/ValueOutput;)V"))
     private void save(ValueOutput output, CallbackInfo ci) {
+        output.putBoolean("WasSpawned", wasSpawned);
         if (allianceId != null)
             output.putString("AllianceId", allianceId);
     }
@@ -130,6 +146,7 @@ public abstract class EntityMixin<T extends Entity> implements VPEntity<T> {
     @Inject(method = "load", at = @At(value = "INVOKE",
             target = "Lnet/minecraft/world/entity/Entity;readAdditionalSaveData(Lnet/minecraft/world/level/storage/ValueInput;)V"))
     private void load(ValueInput input, CallbackInfo ci) {
+        wasSpawned = input.getBooleanOr("WasSpawned", false);
         allianceId = input.getString("AllianceId").orElse(null);
     }
 

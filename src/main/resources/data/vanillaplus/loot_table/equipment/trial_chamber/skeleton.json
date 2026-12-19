@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:equipment",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "vanillaplus:equipment/trial_chamber/armor_skeleton"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "vanillaplus:equipment/trial_chamber/bow"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "vanillaplus:equipment/trial_chamber/skeleton"
+}

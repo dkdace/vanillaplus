@@ -12,10 +12,7 @@ import net.minecraft.core.component.DataComponents;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.damagesource.DamageSource;
-import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.EquipmentSlot;
-import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.entity.Mob;
+import net.minecraft.world.entity.*;
 import net.minecraft.world.entity.ai.control.MoveControl;
 import net.minecraft.world.entity.ai.goal.GoalSelector;
 import net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal;
@@ -55,6 +52,10 @@ public abstract class MobMixin<T extends Mob> extends LivingEntityMixin<T> imple
     @Getter
     @Setter
     private BlockPos trialSpawnerPos;
+
+    @Shadow
+    @Nullable
+    public abstract EntitySpawnReason getSpawnReason();
 
     @Shadow
     public abstract MoveControl getMoveControl();

@@ -1,5 +1,106 @@
 {
   "components": {
-    "vanillaplus:attack_npcs": true
+    "vanillaplus:attack_npcs": true,
+    "vanillaplus:mob_effects": [
+      {
+        "predicate": {
+          "condition": "minecraft:random_chance",
+          "chance": {
+            "type": "vanillaplus:bad_omen_level",
+            "amount": {
+              "type": "minecraft:lookup",
+              "fallback": 1,
+              "values": [
+                0,
+                0,
+                0.17,
+                0.34,
+                0.51,
+                0.68,
+                0.85
+              ]
+            }
+          }
+        },
+        "effect": "minecraft:speed",
+        "amplifier": 0
+      },
+      {
+        "predicate": {
+          "condition": "minecraft:random_chance",
+          "chance": {
+            "type": "vanillaplus:bad_omen_level",
+            "amount": {
+              "type": "minecraft:lookup",
+              "fallback": 1,
+              "values": [
+                0,
+                0,
+                0,
+                0,
+                0.1,
+                0.2,
+                0.3,
+                0.4,
+                0.5,
+                0.6
+              ]
+            }
+          }
+        },
+        "effect": "minecraft:speed",
+        "amplifier": 1
+      }
+    ],
+    "vanillaplus:skeleton": {
+      "attack_cooldown_multipliers": [
+        {
+          "predicate": {
+            "condition": "minecraft:random_chance",
+            "chance": {
+              "type": "vanillaplus:bad_omen_level",
+              "amount": {
+                "type": "minecraft:lookup",
+                "fallback": 1,
+                "values": [
+                  0,
+                  0,
+                  0,
+                  0.2,
+                  0.4,
+                  0.6,
+                  0.8
+                ]
+              }
+            }
+          },
+          "value": 0.75
+        },
+        {
+          "predicate": {
+            "condition": "minecraft:random_chance",
+            "chance": {
+              "type": "vanillaplus:bad_omen_level",
+              "amount": {
+                "type": "minecraft:lookup",
+                "fallback": 1,
+                "values": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0.17,
+                  0.34,
+                  0.51,
+                  0.68,
+                  0.85
+                ]
+              }
+            }
+          },
+          "value": 0.5
+        }
+      ]
+    }
   }
 }

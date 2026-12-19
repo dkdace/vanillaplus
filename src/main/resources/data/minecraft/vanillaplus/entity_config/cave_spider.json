@@ -1,5 +1,177 @@
 {
   "components": {
-    "vanillaplus:attack_npcs": true
+    "vanillaplus:attack_npcs": true,
+    "vanillaplus:mob_effects": [
+      {
+        "predicate": {
+          "condition": "minecraft:random_chance",
+          "chance": {
+            "type": "vanillaplus:bad_omen_level",
+            "amount": 1
+          }
+        },
+        "effect": "minecraft:strength",
+        "amplifier": 0
+      },
+      {
+        "predicate": {
+          "condition": "minecraft:random_chance",
+          "chance": {
+            "type": "vanillaplus:bad_omen_level",
+            "amount": {
+              "type": "minecraft:lookup",
+              "fallback": 1,
+              "values": [
+                0,
+                0,
+                0.2,
+                0.4,
+                0.6,
+                0.8
+              ]
+            }
+          }
+        },
+        "effect": "minecraft:strength",
+        "amplifier": 1
+      },
+      {
+        "predicate": {
+          "condition": "minecraft:random_chance",
+          "chance": {
+            "type": "vanillaplus:bad_omen_level",
+            "amount": {
+              "type": "minecraft:lookup",
+              "fallback": 1,
+              "values": [
+                0.2,
+                0.4,
+                0.6,
+                0.8
+              ]
+            }
+          }
+        },
+        "effect": "minecraft:fire_resistance",
+        "amplifier": 0
+      },
+      {
+        "predicate": {
+          "condition": "minecraft:random_chance",
+          "chance": {
+            "type": "vanillaplus:bad_omen_level",
+            "amount": {
+              "type": "minecraft:lookup",
+              "fallback": 1,
+              "values": [
+                0.4,
+                0.6,
+                0.8
+              ]
+            }
+          }
+        },
+        "effect": "minecraft:speed",
+        "amplifier": 0
+      },
+      {
+        "predicate": {
+          "condition": "minecraft:random_chance",
+          "chance": {
+            "type": "vanillaplus:bad_omen_level",
+            "amount": {
+              "type": "minecraft:lookup",
+              "fallback": 1,
+              "values": [
+                0,
+                0,
+                0.2,
+                0.4,
+                0.6,
+                0.8
+              ]
+            }
+          }
+        },
+        "effect": "minecraft:speed",
+        "amplifier": 1
+      },
+      {
+        "predicate": {
+          "condition": "minecraft:random_chance",
+          "chance": {
+            "type": "vanillaplus:bad_omen_level",
+            "amount": 1
+          }
+        },
+        "effect": "minecraft:regeneration",
+        "amplifier": 1
+      },
+      {
+        "predicate": {
+          "condition": "minecraft:random_chance",
+          "chance": {
+            "type": "vanillaplus:bad_omen_level",
+            "amount": {
+              "type": "minecraft:lookup",
+              "fallback": 1,
+              "values": [
+                0.4,
+                0.6,
+                0.8
+              ]
+            }
+          }
+        },
+        "effect": "minecraft:regeneration",
+        "amplifier": 2
+      },
+      {
+        "predicate": {
+          "condition": "minecraft:random_chance",
+          "chance": {
+            "type": "vanillaplus:bad_omen_level",
+            "amount": {
+              "type": "minecraft:lookup",
+              "fallback": 1,
+              "values": [
+                0,
+                0,
+                0.2,
+                0.4,
+                0.6,
+                0.8
+              ]
+            }
+          }
+        },
+        "effect": "minecraft:regeneration",
+        "amplifier": 3
+      },
+      {
+        "predicate": {
+          "condition": "minecraft:random_chance",
+          "chance": {
+            "type": "vanillaplus:bad_omen_level",
+            "amount": {
+              "type": "minecraft:lookup",
+              "fallback": 1,
+              "values": [
+                0,
+                0,
+                0,
+                0.17,
+                0.34,
+                0.51,
+                0.68,
+                0.85
+              ]
+            }
+          }
+        },
+        "effect": "minecraft:invisibility",
+        "amplifier": 0
+      }
+    ]
   }
 }

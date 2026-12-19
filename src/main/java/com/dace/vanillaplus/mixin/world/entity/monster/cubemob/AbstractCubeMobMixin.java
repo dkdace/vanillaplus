@@ -11,10 +11,22 @@ import net.minecraft.world.entity.animal.golem.IronGolem;
 import net.minecraft.world.entity.monster.cubemob.AbstractCubeMob;
 import net.minecraft.world.entity.npc.villager.AbstractVillager;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 
 @Mixin(AbstractCubeMob.class)
 public abstract class AbstractCubeMobMixin<T extends AbstractCubeMob> extends MobMixin<T> {
+    @Shadow
+    public abstract int getSize();
+
+    @Shadow
+    public abstract void setSize(int size, boolean updateHealth);
+
+    @Shadow
+    protected int getJumpDelay() {
+        return 0;
+    }
+
     @Definition(id = "entity", local = @Local(type = Entity.class, argsOnly = true))
     @Definition(id = "IronGolem", type = IronGolem.class)
     @Expression("entity instanceof IronGolem")

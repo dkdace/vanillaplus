@@ -62,6 +62,7 @@
     "world.entity.monster.SilverfishMixin",
     "world.entity.monster.StriderMixin",
     "world.entity.monster.WitchMixin",
+    "world.entity.monster.breeze.ShootMixin",
     "world.entity.monster.cubemob.AbstractCubeMobMixin",
     "world.entity.monster.cubemob.SlimeMixin",
     "world.entity.monster.cubemob.SulfurCubeMixin",

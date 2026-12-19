@@ -1,0 +1,63 @@
+{
+  "loot_tables_to_eject": [
+    {
+      "data": "vanillaplus:spawners/ominous/trial_chamber/reward",
+      "weight": 1
+    }
+  ],
+  "simultaneous_mobs": 8.0,
+  "simultaneous_mobs_added_per_player": 4.0,
+  "spawn_potentials": [
+    {
+      "data": {
+        "entity": {
+          "id": "minecraft:silverfish",
+          "AllianceId": "TrialSpawner"
+        }
+      },
+      "weight": 1
+    }
+  ],
+  "ticks_between_spawn": 10,
+  "total_mobs": 24.0,
+  "total_mobs_added_per_player": 8.0,
+  "ominous": {
+    "experiences": [
+      30,
+      40,
+      55,
+      75,
+      100,
+      130,
+      165,
+      205,
+      250,
+      300
+    ],
+    "ominous_item_cooldowns": [
+      110,
+      104,
+      98,
+      92,
+      86,
+      80,
+      74,
+      68,
+      62,
+      56
+    ],
+    "ominous_item_activation_delays": [
+      56,
+      52,
+      48,
+      44,
+      40,
+      36,
+      32,
+      28,
+      24,
+      20
+    ],
+    "randomize_ominous_items": true
+  }
+}
