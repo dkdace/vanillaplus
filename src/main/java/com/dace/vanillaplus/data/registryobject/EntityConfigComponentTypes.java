@@ -28,6 +28,8 @@ import java.util.function.Supplier;
 public final class EntityConfigComponentTypes {
     public static final RegistryObject<Codec<List<AttributeInstance.Packed>>> ATTRIBUTES = create(
             "attributes", () -> AttributeInstance.Packed.LIST_CODEC);
+    public static final RegistryObject<Codec<Boolean>> CAN_USE_SHIELDS = create(
+            "can_use_shields", () -> Codec.BOOL);
     public static final RegistryObject<Codec<Boolean>> ATTACK_NPCS = create(
             "attack_npcs", () -> Codec.BOOL);
     public static final RegistryObject<Codec<NpcConfig>> NPC = create(
