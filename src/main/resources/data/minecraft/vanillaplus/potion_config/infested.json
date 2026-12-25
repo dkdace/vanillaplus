@@ -1,0 +1,8 @@
+{
+  "effects": [
+    {
+      "id": "minecraft:infested",
+      "duration": 1200
+    }
+  ]
+}

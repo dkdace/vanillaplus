@@ -15,6 +15,13 @@ public interface VPSilverfish extends VPMob<Silverfish> {
     }
 
     /**
+     * 벌레 먹음 효과 ({@link MobEffects#INFESTED})에 의해 생성되었는지 확인한다.
+     *
+     * @return 벌레 먹음 효과에 의한 생성 여부
+     */
+    boolean isSpawnedByInfested();
+
+    /**
      * 벌레 먹음 효과 ({@link MobEffects#INFESTED})에 의한 생성 여부를 지정한다.
      *
      * @param isSpawnedByInfested 벌레 먹음 효과에 의한 생성 여부

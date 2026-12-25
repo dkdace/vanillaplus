@@ -2,7 +2,9 @@ package com.dace.vanillaplus.mixin.world.entity.monster;
 
 import com.dace.vanillaplus.data.registryobject.EntityConfigComponentTypes;
 import com.dace.vanillaplus.extension.world.entity.monster.VPSilverfish;
+import com.dace.vanillaplus.mixin.world.entity.ai.goal.RandomStrollGoalMixin;
 import com.dace.vanillaplus.world.entity.monster.SilverfishConfig;
+import lombok.Getter;
 import lombok.Setter;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.Entity;
@@ -19,10 +21,12 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(Silverfish.class)
 public abstract class SilverfishMixin extends MonsterMixin<Silverfish> implements VPSilverfish {
     @Unique
+    @Getter
     @Setter
     private boolean isSpawnedByInfested = false;
     @Unique
@@ -88,5 +92,15 @@ public abstract class SilverfishMixin extends MonsterMixin<Silverfish> implement
 
         targetSelector.addGoal(2, new NearestAttackableTargetGoal<>(getThis(), AbstractVillager.class, true));
         targetSelector.addGoal(2, new NearestAttackableTargetGoal<>(getThis(), IronGolem.class, true));
+    }
+
+    @Mixin(targets = "net.minecraft.world.entity.monster.Silverfish$SilverfishMergeWithStoneGoal")
+    private abstract static class SilverfishMergeWithStoneGoalMixin extends RandomStrollGoalMixin {
+        @Inject(method = "canUse", at = @At("HEAD"), cancellable = true)
+        private void disableIfSpawnedByInfested(CallbackInfoReturnable<Boolean> cir) {
+            if (SilverfishConfig.get().infestedLifespan().isPresent() && mob instanceof Silverfish silverfish
+                    && VPSilverfish.cast(silverfish).isSpawnedByInfested())
+                cir.setReturnValue(false);
+        }
     }
 }
