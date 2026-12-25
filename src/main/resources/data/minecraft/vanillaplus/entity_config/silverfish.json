@@ -107,6 +107,10 @@
         "effect": "minecraft:speed",
         "amplifier": 2
       }
-    ]
+    ],
+    "vanillaplus:silverfish": {
+      "infested_attack_all_mobs_except_infested_mobs": true,
+      "infested_lifespan_seconds": 60
+    }
   }
 }

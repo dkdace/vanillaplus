@@ -29,6 +29,9 @@ public abstract class PotionMixin implements VPPotion {
 
     public void setConfig(@Nullable PotionConfig config) {
         this.config = config == null ? PotionConfig.DEFAULT : config;
-        getConfig().effects().ifPresent(mobEffectInstances -> this.effects = mobEffectInstances);
+
+        List<MobEffectInstance> mobEffectInstances = getConfig().effects();
+        if (!mobEffectInstances.isEmpty())
+            this.effects = mobEffectInstances;
     }
 }

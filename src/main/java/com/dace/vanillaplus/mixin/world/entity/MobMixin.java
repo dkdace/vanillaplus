@@ -54,6 +54,9 @@ public abstract class MobMixin<T extends Mob> extends LivingEntityMixin<T> imple
     private BlockPos trialSpawnerPos;
 
     @Shadow
+    public abstract boolean isPersistenceRequired();
+
+    @Shadow
     @Nullable
     public abstract EntitySpawnReason getSpawnReason();
 
@@ -70,6 +73,10 @@ public abstract class MobMixin<T extends Mob> extends LivingEntityMixin<T> imple
     @Shadow
     protected AABB getAttackBoundingBox(double horizontalExpansion) {
         throw new UnsupportedOperationException();
+    }
+
+    @Shadow
+    public void aiStep() {
     }
 
     @Shadow
@@ -112,13 +119,13 @@ public abstract class MobMixin<T extends Mob> extends LivingEntityMixin<T> imple
     }
 
     @Inject(method = "addAdditionalSaveData", at = @At("TAIL"))
-    private void addAdditionalSaveData(ValueOutput output, CallbackInfo ci) {
+    protected void onAddAdditionalSaveData(ValueOutput output, CallbackInfo ci) {
         output.putInt("DisableBlockingTime", disableBlockingTime);
         output.storeNullable("TrialSpawnerPos", BlockPos.CODEC, trialSpawnerPos);
     }
 
     @Inject(method = "readAdditionalSaveData", at = @At("TAIL"))
-    private void readAdditionalSaveData(ValueInput input, CallbackInfo ci) {
+    protected void onReadAdditionalSaveData(ValueInput input, CallbackInfo ci) {
         disableBlockingTime = input.getIntOr("DisableBlockingTime", 0);
         trialSpawnerPos = input.read("TrialSpawnerPos", BlockPos.CODEC).orElse(null);
     }

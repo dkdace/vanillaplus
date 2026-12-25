@@ -23,20 +23,20 @@ import net.minecraft.network.syncher.EntityDataSerializers;
 import net.minecraft.network.syncher.SynchedEntityData;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.sounds.SoundEvents;
 import net.minecraft.tags.DamageTypeTags;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
-import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.EntityType;
-import net.minecraft.world.entity.EquipmentSlot;
-import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.*;
 import net.minecraft.world.entity.ai.Brain;
 import net.minecraft.world.entity.ai.attributes.Attribute;
 import net.minecraft.world.entity.ai.attributes.AttributeMap;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
+import net.minecraft.world.entity.projectile.Projectile;
+import net.minecraft.world.entity.projectile.ProjectileDeflection;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.component.AttackRange;
 import net.minecraft.world.item.component.DeathProtection;
@@ -63,6 +63,8 @@ public abstract class LivingEntityMixin<T extends LivingEntity> extends EntityMi
     private static final Identifier RESISTANCE_EFFECT_VALUE_ID = IdentifierUtil.fromPath("resistance");
     @Unique
     private static final Identifier JUMP_STRENGTH_EFFECT_VALUE_ID = IdentifierUtil.fromPath("jump_strength");
+    @Unique
+    private static final Identifier WIND_CHARGED_EFFECT_VALUE_ID = IdentifierUtil.fromPath("projectile_deflection_chance");
     @Unique
     private static final int CLIENT_HURT_DURATION = 60;
     @Unique
@@ -176,6 +178,24 @@ public abstract class LivingEntityMixin<T extends LivingEntity> extends EntityMi
     protected void onSpawn() {
         getConfigComponents().get(EntityConfigComponentTypes.MOB_EFFECTS).ifPresent(list ->
                 list.apply(getThis(), getThis()));
+    }
+
+    @Override
+    public ProjectileDeflection deflection(Projectile projectile) {
+        MobEffectInstance mobEffectInstance = getEffect(MobEffects.WIND_CHARGED);
+        if (mobEffectInstance == null)
+            return super.deflection(projectile);
+
+        return VPMobEffect.cast(mobEffectInstance.getEffect().value()).getConfig()
+                .calculate(WIND_CHARGED_EFFECT_VALUE_ID, mobEffectInstance.getAmplifier())
+                .map(value -> {
+                    if (projectile.is(EntityTypes.BREEZE_WIND_CHARGE) || projectile.is(EntityTypes.WIND_CHARGE) || value <= random.nextDouble())
+                        return null;
+
+                    level().playSound(null, getThis(), SoundEvents.BREEZE_DEFLECT, getSoundSource(), 1, 1);
+                    return ProjectileDeflection.REVERSE;
+                })
+                .orElse(super.deflection(projectile));
     }
 
     @Override

@@ -6,17 +6,22 @@ import com.dace.vanillaplus.extension.world.entity.VPEntity;
 import com.dace.vanillaplus.extension.world.entity.VPEntityType;
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 import com.llamalad7.mixinextras.sugar.Local;
+import lombok.Getter;
 import lombok.NonNull;
+import lombok.Setter;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.syncher.SynchedEntityData;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvent;
+import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LightningBolt;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.item.ItemEntity;
+import net.minecraft.world.entity.projectile.Projectile;
+import net.minecraft.world.entity.projectile.ProjectileDeflection;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Explosion;
 import net.minecraft.world.level.ItemLike;
@@ -47,6 +52,8 @@ public abstract class EntityMixin<T extends Entity> implements VPEntity<T> {
     private boolean wasSpawned = false;
     @Unique
     @Nullable
+    @Getter
+    @Setter
     private String allianceId;
 
     @Shadow
@@ -93,6 +100,9 @@ public abstract class EntityMixin<T extends Entity> implements VPEntity<T> {
     public abstract boolean closerThan(Entity other, double distance);
 
     @Shadow
+    public abstract SoundSource getSoundSource();
+
+    @Shadow
     public abstract void playSound(SoundEvent sound, float volume, float pitch);
 
     @Shadow
@@ -107,6 +117,11 @@ public abstract class EntityMixin<T extends Entity> implements VPEntity<T> {
     protected abstract boolean shouldPlayLavaHurtSound();
 
     @Shadow
+    public ProjectileDeflection deflection(Projectile projectile) {
+        throw new UnsupportedOperationException();
+    }
+
+    @Shadow
     public float getBlockExplosionResistance(Explosion explosion, BlockGetter level, BlockPos pos, BlockState block, FluidState fluid,
                                              float resistance) {
         return 0;
@@ -115,6 +130,9 @@ public abstract class EntityMixin<T extends Entity> implements VPEntity<T> {
     @Shadow
     public void thunderHit(ServerLevel level, LightningBolt lightningBolt) {
     }
+
+    @Shadow
+    public abstract void discard();
 
     @Unique
     protected void onSpawn() {
@@ -159,7 +177,7 @@ public abstract class EntityMixin<T extends Entity> implements VPEntity<T> {
     }
 
     @ModifyReturnValue(method = "considersEntityAsAlly", at = @At("RETURN"))
-    private boolean modifyAllyCondition(boolean isAllied, @Local(argsOnly = true) Entity other) {
+    protected boolean modifyAllyCondition(boolean isAllied, @Local(argsOnly = true) Entity other) {
         String otherAllianceId = ((EntityMixin<?>) (Object) other).allianceId;
         return allianceId != null && allianceId.equals(otherAllianceId) || isAllied;
     }

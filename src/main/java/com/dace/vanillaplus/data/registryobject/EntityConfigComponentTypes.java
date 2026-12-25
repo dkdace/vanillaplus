@@ -8,6 +8,7 @@ import com.dace.vanillaplus.world.entity.config.ConditionalModifierList;
 import com.dace.vanillaplus.world.entity.config.MobEffectModifier;
 import com.dace.vanillaplus.world.entity.decoration.ArmorStandConfig;
 import com.dace.vanillaplus.world.entity.monster.RavagerConfig;
+import com.dace.vanillaplus.world.entity.monster.SilverfishConfig;
 import com.dace.vanillaplus.world.entity.monster.WitchConfig;
 import com.dace.vanillaplus.world.entity.monster.breeze.BreezeConfig;
 import com.dace.vanillaplus.world.entity.monster.cubemob.SlimeConfig;
@@ -64,6 +65,8 @@ public final class EntityConfigComponentTypes {
             "slime", () -> SlimeConfig.CODEC);
     public static final RegistryObject<Codec<SulfurCubeConfig>> SULFUR_CUBE = create(
             "sulfur_cube", () -> SulfurCubeConfig.CODEC);
+    public static final RegistryObject<Codec<SilverfishConfig>> SILVERFISH = create(
+            "silverfish", () -> SilverfishConfig.CODEC);
     public static final RegistryObject<Codec<BreezeConfig>> BREEZE = create(
             "breeze", () -> BreezeConfig.CODEC);
     public static final RegistryObject<Codec<EnderDragonConfig>> ENDER_DRAGON = create(
