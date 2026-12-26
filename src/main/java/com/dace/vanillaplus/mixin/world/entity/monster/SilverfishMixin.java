@@ -5,7 +5,6 @@ import com.dace.vanillaplus.extension.world.entity.monster.VPSilverfish;
 import com.dace.vanillaplus.mixin.world.entity.ai.goal.RandomStrollGoalMixin;
 import com.dace.vanillaplus.world.entity.monster.SilverfishConfig;
 import lombok.Getter;
-import lombok.Setter;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityTypes;
@@ -27,15 +26,24 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 public abstract class SilverfishMixin extends MonsterMixin<Silverfish> implements VPSilverfish {
     @Unique
     @Getter
-    @Setter
+    private boolean canInfestBlocks = true;
+    @Unique
+    @Getter
     private boolean isSpawnedByInfested = false;
     @Unique
     private int lifeTick = 0;
 
     @Override
+    public void setSpawnedByInfested(boolean isSpawnedByInfested) {
+        this.isSpawnedByInfested = isSpawnedByInfested;
+        canInfestBlocks = !isSpawnedByInfested;
+    }
+
+    @Override
     protected void onAddAdditionalSaveData(ValueOutput output, CallbackInfo ci) {
         super.onAddAdditionalSaveData(output, ci);
 
+        output.putBoolean("CanInfestBlocks", canInfestBlocks);
         output.putBoolean("IsSpawnedByInfested", isSpawnedByInfested);
         output.putInt("Lifetime", lifeTick);
     }
@@ -44,6 +52,7 @@ public abstract class SilverfishMixin extends MonsterMixin<Silverfish> implement
     protected void onReadAdditionalSaveData(ValueInput input, CallbackInfo ci) {
         super.onReadAdditionalSaveData(input, ci);
 
+        canInfestBlocks = input.getBooleanOr("CanInfestBlocks", true);
         isSpawnedByInfested = input.getBooleanOr("IsSpawnedByInfested", false);
         lifeTick = input.getIntOr("Lifetime", 0);
     }
@@ -98,8 +107,7 @@ public abstract class SilverfishMixin extends MonsterMixin<Silverfish> implement
     private abstract static class SilverfishMergeWithStoneGoalMixin extends RandomStrollGoalMixin {
         @Inject(method = "canUse", at = @At("HEAD"), cancellable = true)
         private void disableIfSpawnedByInfested(CallbackInfoReturnable<Boolean> cir) {
-            if (SilverfishConfig.get().infestedLifespan().isPresent() && mob instanceof Silverfish silverfish
-                    && VPSilverfish.cast(silverfish).isSpawnedByInfested())
+            if (mob instanceof Silverfish silverfish && !VPSilverfish.cast(silverfish).isCanInfestBlocks())
                 cir.setReturnValue(false);
         }
     }

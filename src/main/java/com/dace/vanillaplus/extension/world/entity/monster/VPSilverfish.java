@@ -15,11 +15,11 @@ public interface VPSilverfish extends VPMob<Silverfish> {
     }
 
     /**
-     * 벌레 먹음 효과 ({@link MobEffects#INFESTED})에 의해 생성되었는지 확인한다.
+     * 돌 블록에 들어가 벌레 먹은 블록으로 바꿀 수 있는지 확인한다.
      *
-     * @return 벌레 먹음 효과에 의한 생성 여부
+     * @return 돌 블록에 들어갈 수 있는지 여부
      */
-    boolean isSpawnedByInfested();
+    boolean isCanInfestBlocks();
 
     /**
      * 벌레 먹음 효과 ({@link MobEffects#INFESTED})에 의한 생성 여부를 지정한다.

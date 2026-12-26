@@ -12,7 +12,8 @@
       "data": {
         "entity": {
           "id": "minecraft:silverfish",
-          "AllianceId": "TrialSpawner"
+          "AllianceId": "TrialSpawner",
+          "CanInfestBlocks": false
         }
       },
       "weight": 1
