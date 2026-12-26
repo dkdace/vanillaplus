@@ -9,7 +9,7 @@
       {
         "amount": 0.2,
         "attribute": "vanillaplus:vehicle_speed_multiplier",
-        "id": "vanillaplus:trim_pattern_effect.wayfinder",
+        "id": "minecraft:trim_pattern.wayfinder",
         "operation": "add_multiplied_base"
       }
     ]

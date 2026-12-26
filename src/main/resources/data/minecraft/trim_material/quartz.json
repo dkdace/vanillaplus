@@ -9,7 +9,7 @@
       {
         "amount": 0.3,
         "attribute": "vanillaplus:fog_distance",
-        "id": "vanillaplus:trim_material_effect.quartz",
+        "id": "minecraft:trim_material.quartz",
         "operation": "add_multiplied_base"
       }
     ]

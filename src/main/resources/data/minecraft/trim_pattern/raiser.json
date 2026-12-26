@@ -9,7 +9,7 @@
       {
         "amount": -0.12,
         "attribute": "vanillaplus:food_exhaustion_multiplier",
-        "id": "vanillaplus:trim_pattern_effect.raiser",
+        "id": "minecraft:trim_pattern.raiser",
         "operation": "add_multiplied_base"
       }
     ]

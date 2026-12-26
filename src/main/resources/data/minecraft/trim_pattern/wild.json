@@ -9,7 +9,7 @@
       {
         "amount": 0.12,
         "attribute": "vanillaplus:heal_multiplier",
-        "id": "vanillaplus:trim_pattern_effect.wild",
+        "id": "minecraft:trim_pattern.wild",
         "operation": "add_multiplied_base"
       }
     ]

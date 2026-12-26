@@ -9,7 +9,7 @@
       {
         "amount": 0.07,
         "attribute": "vanillaplus:sprinting_speed",
-        "id": "vanillaplus:trim_pattern_effect.flow",
+        "id": "minecraft:trim_pattern.flow",
         "operation": "add_value"
       }
     ]

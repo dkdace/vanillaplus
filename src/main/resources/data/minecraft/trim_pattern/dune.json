@@ -16,7 +16,7 @@
             "value": 0.12
           },
           "attribute": "minecraft:movement_speed",
-          "id": "minecraft:trim_pattern_effect.dune",
+          "id": "minecraft:trim_pattern.dune",
           "operation": "add_multiplied_base"
         },
         "requirements": {
