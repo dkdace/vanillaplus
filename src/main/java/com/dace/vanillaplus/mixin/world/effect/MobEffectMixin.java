@@ -19,6 +19,9 @@ import java.util.Objects;
 
 @Mixin(MobEffect.class)
 public abstract class MobEffectMixin<T extends MobEffect> implements VPMobEffect<T> {
+    @Unique
+    @Nullable
+    private MobEffectConfig config;
     @Mutable
     @Shadow
     @Final
@@ -27,9 +30,6 @@ public abstract class MobEffectMixin<T extends MobEffect> implements VPMobEffect
     @Shadow
     @Final
     private Map<Holder<Attribute>, MobEffect.AttributeTemplate> attributeModifiers;
-    @Unique
-    @Nullable
-    private MobEffectConfig config;
 
     @Shadow
     public abstract void onMobRemoved(ServerLevel level, LivingEntity mob, int amplifier, Entity.RemovalReason reason);

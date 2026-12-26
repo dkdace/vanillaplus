@@ -4,6 +4,7 @@ import com.dace.vanillaplus.extension.VPConfigurable;
 import com.dace.vanillaplus.util.IdentifierUtil;
 import com.dace.vanillaplus.world.LootTableReward;
 import com.dace.vanillaplus.world.block.BlockConfig;
+import com.dace.vanillaplus.world.entity.AttributeConfig;
 import com.dace.vanillaplus.world.entity.EntityConfig;
 import com.dace.vanillaplus.world.entity.MobEffectConfig;
 import com.dace.vanillaplus.world.entity.raid.RaidWave;
@@ -41,6 +42,9 @@ public final class DataPackRegistry {
     /** 엔티티 설정 */
     public static final ResourceKey<Registry<EntityConfig>> ENTITY_CONFIG = create("entity_config",
             EntityConfig.DIRECT_CODEC, Registries.ENTITY_TYPE);
+    /** 엔티티 설정 */
+    public static final ResourceKey<Registry<AttributeConfig>> ATTRIBUTE_CONFIG = create("attribute_config",
+            AttributeConfig.DIRECT_CODEC, Registries.ATTRIBUTE);
     /** 아이템 설정 */
     public static final ResourceKey<Registry<ItemConfig>> ITEM_CONFIG = create("item_config",
             ItemConfig.DIRECT_CODEC, Registries.ITEM);
