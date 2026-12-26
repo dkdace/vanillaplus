@@ -1,0 +1,20 @@
+{
+  "category": "neutral",
+  "values": {
+    "vanillaplus:chance_to_spawn_silverfish_upon_taking_damage": {
+      "description_index": 0,
+      "description_value_multiplier": 100,
+      "value": 0.3
+    },
+    "vanillaplus:number_of_silverfish_to_spawn_upon_death": {
+      "sentiment": "neutral",
+      "description_index": 1,
+      "value": 6
+    },
+    "vanillaplus:sensitive_to_bane_of_arthropods": {
+      "sentiment": "negative",
+      "description_index": 2,
+      "value": 1
+    }
+  }
+}

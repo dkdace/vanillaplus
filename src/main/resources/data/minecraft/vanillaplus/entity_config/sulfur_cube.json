@@ -1,5 +1,11 @@
 {
   "components": {
+    "vanillaplus:attributes": [
+      {
+        "id": "minecraft:fall_damage_multiplier",
+        "base": 0
+      }
+    ],
     "vanillaplus:sulfur_cube": {
       "can_burn": true,
       "burning_noxious_gas_effects": [

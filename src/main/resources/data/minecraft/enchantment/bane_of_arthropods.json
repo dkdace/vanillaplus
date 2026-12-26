@@ -19,11 +19,25 @@
           }
         },
         "requirements": {
-          "condition": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
-            "minecraft:entity_type": "#minecraft:sensitive_to_bane_of_arthropods"
-          }
+          "condition": "minecraft:any_of",
+          "terms": [
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "minecraft:entity_type": "#minecraft:sensitive_to_bane_of_arthropods"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "minecraft:effects": {
+                  "minecraft:infested": {}
+                }
+              }
+            }
+          ]
         }
       }
     ],
@@ -55,11 +69,25 @@
           "condition": "minecraft:all_of",
           "terms": [
             {
-              "condition": "minecraft:entity_properties",
-              "entity": "this",
-              "predicate": {
-                "minecraft:entity_type": "#minecraft:sensitive_to_bane_of_arthropods"
-              }
+              "condition": "minecraft:any_of",
+              "terms": [
+                {
+                  "condition": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "minecraft:entity_type": "#minecraft:sensitive_to_bane_of_arthropods"
+                  }
+                },
+                {
+                  "condition": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "minecraft:effects": {
+                      "minecraft:infested": {}
+                    }
+                  }
+                }
+              ]
             },
             {
               "condition": "minecraft:damage_source_properties",

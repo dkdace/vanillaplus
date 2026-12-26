@@ -3,9 +3,10 @@ package com.dace.vanillaplus.data;
 import com.dace.vanillaplus.extension.VPConfigurable;
 import com.dace.vanillaplus.util.IdentifierUtil;
 import com.dace.vanillaplus.world.LootTableReward;
-import com.dace.vanillaplus.world.MobEffectValues;
 import com.dace.vanillaplus.world.block.BlockConfig;
+import com.dace.vanillaplus.world.entity.AttributeConfig;
 import com.dace.vanillaplus.world.entity.EntityConfig;
+import com.dace.vanillaplus.world.entity.MobEffectConfig;
 import com.dace.vanillaplus.world.entity.raid.RaidWave;
 import com.dace.vanillaplus.world.item.ItemConfig;
 import com.dace.vanillaplus.world.item.PotionConfig;
@@ -33,9 +34,6 @@ public final class DataPackRegistry {
 
     /** 노획물 테이블 보상 */
     public static final ResourceKey<Registry<LootTableReward>> LOOT_TABLE_REWARD = create("loot_table_reward");
-    /** 상태 효과 값 */
-    public static final ResourceKey<Registry<MobEffectValues>> MOB_EFFECT_VALUES = create("mob_effect",
-            MobEffectValues.DIRECT_CODEC, Registries.MOB_EFFECT);
     /** 습격 웨이브 정보 */
     public static final ResourceKey<Registry<RaidWave>> RAID_WAVE = create("raid_wave");
     /** 블록 설정 */
@@ -44,10 +42,16 @@ public final class DataPackRegistry {
     /** 엔티티 설정 */
     public static final ResourceKey<Registry<EntityConfig>> ENTITY_CONFIG = create("entity_config",
             EntityConfig.DIRECT_CODEC, Registries.ENTITY_TYPE);
+    /** 엔티티 설정 */
+    public static final ResourceKey<Registry<AttributeConfig>> ATTRIBUTE_CONFIG = create("attribute_config",
+            AttributeConfig.DIRECT_CODEC, Registries.ATTRIBUTE);
     /** 아이템 설정 */
     public static final ResourceKey<Registry<ItemConfig>> ITEM_CONFIG = create("item_config",
             ItemConfig.DIRECT_CODEC, Registries.ITEM);
-    /** 물약 수정자 */
+    /** 상태 효과 설정 */
+    public static final ResourceKey<Registry<MobEffectConfig>> MOB_EFFECT_CONFIG = create("mob_effect_config",
+            MobEffectConfig.DIRECT_CODEC, Registries.MOB_EFFECT);
+    /** 물약 설정 */
     public static final ResourceKey<Registry<PotionConfig>> POTION_CONFIG = create("potion_config",
             PotionConfig.DIRECT_CODEC, Registries.POTION);
 

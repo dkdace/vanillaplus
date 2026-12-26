@@ -1,0 +1,204 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "count": {
+                "type": "minecraft:uniform",
+                "max": {
+                  "type": "vanillaplus:bad_omen_level",
+                  "amount": {
+                    "type": "minecraft:lookup",
+                    "fallback": 1,
+                    "values": [
+                      4,
+                      5,
+                      6,
+                      7,
+                      8,
+                      10,
+                      12,
+                      14,
+                      16,
+                      18
+                    ]
+                  }
+                },
+                "min": {
+                  "type": "vanillaplus:bad_omen_level",
+                  "amount": {
+                    "type": "minecraft:lookup",
+                    "fallback": 1,
+                    "values": [
+                      2,
+                      3,
+                      4,
+                      5,
+                      6,
+                      8,
+                      10,
+                      12,
+                      14,
+                      16
+                    ]
+                  }
+                }
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:honey_bottle"
+        },
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "count": {
+                "type": "minecraft:uniform",
+                "max": {
+                  "type": "vanillaplus:bad_omen_level",
+                  "amount": {
+                    "type": "minecraft:lookup",
+                    "fallback": 1,
+                    "values": [
+                      2,
+                      2,
+                      3,
+                      3,
+                      4,
+                      4,
+                      5,
+                      6,
+                      7,
+                      8
+                    ]
+                  }
+                },
+                "min": {
+                  "type": "vanillaplus:bad_omen_level",
+                  "amount": {
+                    "type": "minecraft:lookup",
+                    "fallback": 1,
+                    "values": [
+                      1,
+                      2,
+                      2,
+                      3,
+                      3,
+                      4,
+                      4,
+                      5,
+                      6,
+                      7
+                    ]
+                  }
+                }
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:golden_apple"
+        },
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "count": {
+                "type": "minecraft:uniform",
+                "max": {
+                  "type": "vanillaplus:bad_omen_level",
+                  "amount": {
+                    "type": "minecraft:lookup",
+                    "fallback": 1,
+                    "values": [
+                      1,
+                      1,
+                      2,
+                      2,
+                      2,
+                      2,
+                      3,
+                      3,
+                      3,
+                      3
+                    ]
+                  }
+                },
+                "min": {
+                  "type": "vanillaplus:bad_omen_level",
+                  "amount": {
+                    "type": "minecraft:lookup",
+                    "fallback": 1,
+                    "values": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      2,
+                      2,
+                      2,
+                      2,
+                      3,
+                      3
+                    ]
+                  }
+                }
+              },
+              "function": "minecraft:set_count"
+            },
+            {
+              "function": "minecraft:set_random_potion",
+              "options": [
+                "minecraft:strong_healing",
+                "minecraft:long_regeneration",
+                "minecraft:strong_regeneration",
+                "minecraft:long_strength",
+                "minecraft:strong_strength"
+              ]
+            }
+          ],
+          "name": "minecraft:potion"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "vanillaplus:ominous_trial_key_fragment",
+          "functions": [
+            {
+              "count": {
+                "type": "vanillaplus:bad_omen_level",
+                "amount": {
+                  "type": "minecraft:lookup",
+                  "fallback": 1,
+                  "values": [
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    8,
+                    10,
+                    12,
+                    14,
+                    16
+                  ]
+                }
+              },
+              "function": "minecraft:set_count"
+            }
+          ]
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "minecraft:spawners/ominous/trial_chamber/consumables"
+}
