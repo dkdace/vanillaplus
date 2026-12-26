@@ -1,0 +1,9 @@
+{
+  "attributes": {
+    "vanillaplus:eating_time": {
+      "id": "minecraft:effect.nausea",
+      "amount": 1,
+      "operation": "add_multiplied_total"
+    }
+  }
+}
