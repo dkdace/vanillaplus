@@ -1,5 +1,11 @@
 {
   "components": {
+    "vanillaplus:attributes": [
+      {
+        "id": "minecraft:fall_damage_multiplier",
+        "base": 0
+      }
+    ],
     "vanillaplus:attack_npcs": true,
     "vanillaplus:mob_effects": [
       {
