@@ -12,7 +12,7 @@
       {
         "amount": 0.05,
         "attribute": "minecraft:block_break_speed",
-        "id": "vanillaplus:trim_material_effect.diamond",
+        "id": "minecraft:trim_material.diamond",
         "operation": "add_multiplied_base"
       }
     ]

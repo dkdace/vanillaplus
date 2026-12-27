@@ -1,7 +1,7 @@
 package com.dace.vanillaplus.mixin.world.entity.npc.villager;
 
+import com.dace.vanillaplus.data.config.entity.VillagerConfig;
 import com.dace.vanillaplus.extension.world.item.enchantment.VPEnchantment;
-import com.dace.vanillaplus.world.entity.npc.villager.VillagerConfig;
 import com.llamalad7.mixinextras.expression.Definition;
 import com.llamalad7.mixinextras.expression.Expression;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;

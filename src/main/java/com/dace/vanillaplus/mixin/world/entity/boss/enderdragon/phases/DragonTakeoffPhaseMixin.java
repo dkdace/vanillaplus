@@ -1,6 +1,6 @@
 package com.dace.vanillaplus.mixin.world.entity.boss.enderdragon.phases;
 
-import com.dace.vanillaplus.world.entity.boss.enderdragon.EnderDragonConfig;
+import com.dace.vanillaplus.data.config.entity.EnderDragonConfig;
 import net.minecraft.world.entity.boss.enderdragon.phases.DragonTakeoffPhase;
 import net.minecraft.world.level.block.LevelEvent;
 import org.spongepowered.asm.mixin.Mixin;

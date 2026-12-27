@@ -1,7 +1,7 @@
 package com.dace.vanillaplus.mixin.world.entity.monster.illager;
 
-import com.dace.vanillaplus.world.entity.CrossbowMobConfig;
-import com.dace.vanillaplus.world.entity.raid.RaiderConfig;
+import com.dace.vanillaplus.data.config.entity.CrossbowMobConfig;
+import com.dace.vanillaplus.data.config.entity.RaiderConfig;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.ai.goal.OpenDoorGoal;

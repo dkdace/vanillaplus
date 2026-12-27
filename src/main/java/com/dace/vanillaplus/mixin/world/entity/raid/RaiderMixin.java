@@ -1,9 +1,9 @@
 package com.dace.vanillaplus.mixin.world.entity.raid;
 
+import com.dace.vanillaplus.data.config.entity.RaiderConfig;
 import com.dace.vanillaplus.data.registryobject.VPGameRules;
 import com.dace.vanillaplus.mixin.world.entity.monster.MonsterMixin;
 import com.dace.vanillaplus.util.IdentifierUtil;
-import com.dace.vanillaplus.world.entity.raid.RaiderConfig;
 import com.llamalad7.mixinextras.injector.v2.WrapWithCondition;
 import com.llamalad7.mixinextras.sugar.Local;
 import net.minecraft.core.registries.Registries;

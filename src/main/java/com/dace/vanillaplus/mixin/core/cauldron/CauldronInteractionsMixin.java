@@ -1,8 +1,8 @@
 package com.dace.vanillaplus.mixin.core.cauldron;
 
+import com.dace.vanillaplus.data.config.block.WaterCauldronConfig;
 import com.dace.vanillaplus.data.registryobject.VPSoundEvents;
 import com.dace.vanillaplus.extension.VPMixin;
-import com.dace.vanillaplus.world.block.WaterCauldronConfig;
 import com.dace.vanillaplus.world.block.entity.WaterCauldronBlockEntity;
 import com.llamalad7.mixinextras.expression.Definition;
 import com.llamalad7.mixinextras.expression.Expression;

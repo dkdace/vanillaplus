@@ -1,9 +1,9 @@
 package com.dace.vanillaplus.mixin.world.inventory;
 
+import com.dace.vanillaplus.data.config.block.BrewingStandConfig;
 import com.dace.vanillaplus.extension.VPMixin;
 import com.dace.vanillaplus.extension.world.inventory.VPBrewingStandMenu;
 import com.dace.vanillaplus.extension.world.level.block.entity.VPBrewingStandBlockEntity;
-import com.dace.vanillaplus.world.block.BrewingStandConfig;
 import com.dace.vanillaplus.world.item.crafting.BrewingRecipe;
 import com.llamalad7.mixinextras.expression.Definition;
 import com.llamalad7.mixinextras.expression.Expression;

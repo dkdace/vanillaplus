@@ -1,6 +1,6 @@
 package com.dace.vanillaplus.mixin.world.level.block.entity;
 
-import com.dace.vanillaplus.world.block.BellConfig;
+import com.dace.vanillaplus.data.config.block.BellConfig;
 import net.minecraft.world.level.block.entity.BellBlockEntity;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

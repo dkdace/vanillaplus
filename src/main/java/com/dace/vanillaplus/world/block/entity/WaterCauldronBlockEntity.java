@@ -1,9 +1,9 @@
 package com.dace.vanillaplus.world.block.entity;
 
+import com.dace.vanillaplus.data.config.block.WaterCauldronConfig;
 import com.dace.vanillaplus.data.registryobject.VPBlockEntityTypes;
 import com.dace.vanillaplus.extension.world.level.block.VPLayeredCauldronBlock;
 import com.dace.vanillaplus.util.ColorUtil;
-import com.dace.vanillaplus.world.block.WaterCauldronConfig;
 import lombok.Getter;
 import lombok.NonNull;
 import net.minecraft.core.BlockPos;

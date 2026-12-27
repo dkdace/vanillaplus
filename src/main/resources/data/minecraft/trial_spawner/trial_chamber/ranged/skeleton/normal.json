@@ -1,0 +1,26 @@
+{
+  "loot_tables_to_eject": [
+    {
+      "data": "vanillaplus:spawners/trial_chamber/reward",
+      "weight": 1
+    }
+  ],
+  "simultaneous_mobs": 3.0,
+  "simultaneous_mobs_added_per_player": 0.5,
+  "spawn_potentials": [
+    {
+      "data": {
+        "entity": {
+          "id": "minecraft:skeleton",
+          "AllianceId": "TrialSpawner"
+        },
+        "equipment": {
+          "loot_table": "vanillaplus:equipment/trial_chamber/bow",
+          "slot_drop_chances": 0.0
+        }
+      },
+      "weight": 1
+    }
+  ],
+  "ticks_between_spawn": 20
+}

@@ -12,7 +12,7 @@
       {
         "amount": 0.25,
         "attribute": "vanillaplus:beacon_effect_range",
-        "id": "vanillaplus:trim_material_effect.netherite",
+        "id": "minecraft:trim_material.netherite",
         "operation": "add_multiplied_base"
       }
     ]

@@ -1,9 +1,9 @@
 package com.dace.vanillaplus.mixin.world.entity.projectile.hurtingprojectile;
 
 import com.dace.vanillaplus.data.VPTags;
+import com.dace.vanillaplus.data.config.entity.EnderDragonConfig;
 import com.dace.vanillaplus.extension.world.entity.boss.enderdragon.VPEnderDragon;
 import com.dace.vanillaplus.mixin.world.entity.projectile.ProjectileMixin;
-import com.dace.vanillaplus.world.entity.boss.enderdragon.EnderDragonConfig;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import com.llamalad7.mixinextras.sugar.Local;

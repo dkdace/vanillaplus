@@ -1,7 +1,7 @@
 package com.dace.vanillaplus.extension.world.level.block;
 
+import com.dace.vanillaplus.data.config.LootTableReward;
 import com.dace.vanillaplus.extension.world.level.block.entity.VPRandomizableContainerBlockEntity;
-import com.dace.vanillaplus.world.LootTableReward;
 import lombok.NonNull;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;

@@ -9,7 +9,7 @@
       {
         "amount": 0.3,
         "attribute": "vanillaplus:item_pickup_range",
-        "id": "vanillaplus:trim_material_effect.redstone",
+        "id": "minecraft:trim_material.redstone",
         "operation": "add_multiplied_base"
       }
     ]

@@ -4,7 +4,6 @@ import com.dace.vanillaplus.util.CodecUtil;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
-import lombok.AllArgsConstructor;
 import lombok.NonNull;
 import net.minecraft.network.chat.CommonComponents;
 import net.minecraft.network.chat.Component;
@@ -26,11 +25,12 @@ import java.util.function.Consumer;
  * @param descriptionValueMultiplier 설명 표시 값에 적용되는 배수
  * @param levelBasedValue            레벨 기반 값
  */
-public record Described(@NonNull Sentiment sentiment, int descriptionIndex, float descriptionValueMultiplier,
+public record Described(@NonNull Attribute.Sentiment sentiment, int descriptionIndex, float descriptionValueMultiplier,
                         @NonNull LevelBasedValue levelBasedValue) implements LevelBasedValue, Comparable<Described> {
     /** JSON 코덱 */
     public static final MapCodec<Described> TYPED_CODEC = RecordCodecBuilder.mapCodec(instance -> instance
-            .group(Sentiment.CODEC.optionalFieldOf("sentiment", Sentiment.POSITIVE).forGetter(Described::sentiment),
+            .group(CodecUtil.fromEnum(Attribute.Sentiment.class).optionalFieldOf("sentiment", Attribute.Sentiment.POSITIVE)
+                            .forGetter(Described::sentiment),
                     ExtraCodecs.NON_NEGATIVE_INT.fieldOf("description_index").forGetter(Described::descriptionIndex),
                     Codec.FLOAT.optionalFieldOf("description_value_multiplier", 1F).forGetter(Described::descriptionValueMultiplier),
                     LevelBasedValue.CODEC.fieldOf("value").forGetter(Described::levelBasedValue))
@@ -57,7 +57,7 @@ public record Described(@NonNull Sentiment sentiment, int descriptionIndex, floa
         String argument = ItemAttributeModifiers.ATTRIBUTE_MODIFIER_FORMAT.format(value * descriptionValueMultiplier);
 
         MutableComponent component = Component.translatable(key, argument);
-        componentConsumer.accept(CommonComponents.space().append(component).withStyle(sentiment.attributeSentiment.getStyle(value > 0)));
+        componentConsumer.accept(CommonComponents.space().append(component).withStyle(sentiment.getStyle(value > 0)));
     }
 
     @Override
@@ -69,24 +69,5 @@ public record Described(@NonNull Sentiment sentiment, int descriptionIndex, floa
     @Override
     public int compareTo(@NonNull Described o) {
         return Integer.compare(descriptionIndex, o.descriptionIndex);
-    }
-
-    /**
-     * 효과의 유형.
-     */
-    @AllArgsConstructor
-    private enum Sentiment {
-        /** 이로운 효과 */
-        POSITIVE(Attribute.Sentiment.POSITIVE),
-        /** 중립 효과 */
-        NEUTRAL(Attribute.Sentiment.NEUTRAL),
-        /** 해로운 효과 */
-        NEGATIVE(Attribute.Sentiment.NEGATIVE);
-
-        /** JSON 코덱 */
-        private static final Codec<Sentiment> CODEC = CodecUtil.fromEnum(Sentiment.class);
-
-        /** 색상 */
-        private final Attribute.Sentiment attributeSentiment;
     }
 }

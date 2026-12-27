@@ -1,0 +1,25 @@
+{
+  "category": "neutral",
+  "attributes": {
+    "forge:swim_speed": {
+      "id": "minecraft:effect.weaving",
+      "amount": -0.7,
+      "operation": "add_multiplied_total"
+    }
+  },
+  "values": {
+    "vanillaplus:ignore_cobweb_speed_reduction": {
+      "description_index": 0,
+      "value": 1
+    },
+    "vanillaplus:enable_wall_climbing": {
+      "description_index": 1,
+      "value": 1
+    },
+    "vanillaplus:cobweb_radius_upon_death": {
+      "sentiment": "neutral",
+      "description_index": 2,
+      "value": 2
+    }
+  }
+}

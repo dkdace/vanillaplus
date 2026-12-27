@@ -1,5 +1,6 @@
 package com.dace.vanillaplus.world.item;
 
+import com.dace.vanillaplus.data.config.item.RecoveryCompassConfig;
 import com.dace.vanillaplus.data.registryobject.VPSoundEvents;
 import com.dace.vanillaplus.network.NetworkManager;
 import com.dace.vanillaplus.network.client.ItemOverlayPacket;

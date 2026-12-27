@@ -16,7 +16,7 @@
             "value": 0.25
           },
           "attribute": "forge:swim_speed",
-          "id": "minecraft:trim_pattern_effect.coast",
+          "id": "minecraft:trim_pattern.coast",
           "operation": "add_multiplied_base"
         },
         "requirements": {

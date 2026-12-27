@@ -1,8 +1,8 @@
 package com.dace.vanillaplus.data;
 
+import com.dace.vanillaplus.data.config.LootTableReward;
+import com.dace.vanillaplus.data.config.RaidWave;
 import com.dace.vanillaplus.util.IdentifierUtil;
-import com.dace.vanillaplus.world.LootTableReward;
-import com.dace.vanillaplus.world.entity.raid.RaidWave;
 import com.mojang.logging.LogUtils;
 import com.mojang.serialization.Codec;
 import lombok.NonNull;

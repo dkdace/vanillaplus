@@ -1,10 +1,10 @@
 package com.dace.vanillaplus.mixin.world.item;
 
+import com.dace.vanillaplus.data.config.item.InstrumentConfig;
 import com.dace.vanillaplus.data.registryobject.VPDataComponentTypes;
 import com.dace.vanillaplus.extension.world.item.VPInstrument;
 import com.dace.vanillaplus.network.NetworkManager;
 import com.dace.vanillaplus.network.client.StopSoundPacket;
-import com.dace.vanillaplus.world.item.InstrumentConfig;
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 import com.llamalad7.mixinextras.injector.v2.WrapWithCondition;
 import com.llamalad7.mixinextras.sugar.Local;

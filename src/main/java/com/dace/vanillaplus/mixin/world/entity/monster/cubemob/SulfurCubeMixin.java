@@ -1,8 +1,8 @@
 package com.dace.vanillaplus.mixin.world.entity.monster.cubemob;
 
+import com.dace.vanillaplus.data.config.entity.SulfurCubeConfig;
+import com.dace.vanillaplus.data.config.item.FireChargeConfig;
 import com.dace.vanillaplus.extension.world.level.block.entity.VPPotentSulfurBlockEntity;
-import com.dace.vanillaplus.world.entity.monster.cubemob.SulfurCubeConfig;
-import com.dace.vanillaplus.world.item.FireChargeConfig;
 import com.llamalad7.mixinextras.expression.Definition;
 import com.llamalad7.mixinextras.expression.Expression;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;

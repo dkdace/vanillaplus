@@ -16,7 +16,7 @@
             "value": 0.12
           },
           "attribute": "minecraft:movement_speed",
-          "id": "minecraft:trim_pattern_effect.tide",
+          "id": "minecraft:trim_pattern.tide",
           "operation": "add_multiplied_base"
         },
         "requirements": {
@@ -34,7 +34,7 @@
           "type": "minecraft:attribute",
           "amount": 0.12,
           "attribute": "forge:swim_speed",
-          "id": "minecraft:trim_pattern_effect.tide",
+          "id": "minecraft:trim_pattern.tide",
           "operation": "add_multiplied_base"
         },
         "requirements": {

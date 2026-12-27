@@ -1,7 +1,7 @@
 package com.dace.vanillaplus.mixin.world.entity.npc.wanderingtrader;
 
+import com.dace.vanillaplus.data.config.entity.NpcConfig;
 import com.dace.vanillaplus.mixin.world.entity.npc.villager.AbstractVillagerMixin;
-import com.dace.vanillaplus.world.entity.npc.NpcConfig;
 import com.llamalad7.mixinextras.expression.Definition;
 import com.llamalad7.mixinextras.expression.Expression;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;

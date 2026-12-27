@@ -9,7 +9,7 @@
       {
         "amount": -0.15,
         "attribute": "vanillaplus:vibration_transmit_range",
-        "id": "vanillaplus:trim_pattern_effect.silence",
+        "id": "minecraft:trim_pattern.silence",
         "operation": "add_multiplied_base"
       }
     ],

@@ -1,13 +1,14 @@
 package com.dace.vanillaplus.extension.world.entity;
 
 import com.dace.vanillaplus.data.VPDataComponentMap;
+import com.dace.vanillaplus.data.config.entity.EntityConfig;
 import com.dace.vanillaplus.extension.VPMixin;
-import com.dace.vanillaplus.world.entity.EntityConfig;
 import lombok.NonNull;
 import net.minecraft.core.TypedInstance;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraftforge.common.extensions.IForgeEntity;
+import org.jetbrains.annotations.Nullable;
 
 /**
  * {@link Entity}를 확장하는 인터페이스.
@@ -27,4 +28,15 @@ public interface VPEntity<T extends Entity> extends VPMixin<T>, TypedInstance<En
      */
     @NonNull
     VPDataComponentMap getConfigComponents();
+
+    /**
+     * @return 동맹 ID
+     */
+    @Nullable
+    String getAllianceId();
+
+    /**
+     * @param allianceId 동맹 ID
+     */
+    void setAllianceId(@Nullable String allianceId);
 }

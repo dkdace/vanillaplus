@@ -1,8 +1,8 @@
 package com.dace.vanillaplus.mixin.world.level.block;
 
+import com.dace.vanillaplus.data.config.block.PotentSulfurConfig;
 import com.dace.vanillaplus.extension.world.level.block.entity.VPPotentSulfurBlockEntity;
 import com.dace.vanillaplus.extension.world.level.block.state.properties.VPPotentSulfurState;
-import com.dace.vanillaplus.world.block.PotentSulfurConfig;
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 import com.llamalad7.mixinextras.sugar.Local;
 import net.minecraft.core.BlockPos;

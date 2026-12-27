@@ -9,7 +9,7 @@
       {
         "amount": 0.06,
         "attribute": "minecraft:attack_speed",
-        "id": "vanillaplus:trim_pattern_effect.shaper",
+        "id": "minecraft:trim_pattern.shaper",
         "operation": "add_multiplied_base"
       }
     ]

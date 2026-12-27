@@ -9,7 +9,7 @@
       {
         "amount": -0.15,
         "attribute": "minecraft:fall_damage_multiplier",
-        "id": "vanillaplus:trim_pattern_effect.vex",
+        "id": "minecraft:trim_pattern.vex",
         "operation": "add_value"
       }
     ],

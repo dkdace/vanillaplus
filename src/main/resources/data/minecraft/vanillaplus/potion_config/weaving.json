@@ -1,0 +1,8 @@
+{
+  "effects": [
+    {
+      "id": "minecraft:weaving",
+      "duration": 1200
+    }
+  ]
+}

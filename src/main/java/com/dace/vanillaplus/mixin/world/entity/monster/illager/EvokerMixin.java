@@ -1,6 +1,6 @@
 package com.dace.vanillaplus.mixin.world.entity.monster.illager;
 
-import com.dace.vanillaplus.world.entity.raid.RaiderConfig;
+import com.dace.vanillaplus.data.config.entity.RaiderConfig;
 import com.llamalad7.mixinextras.sugar.Local;
 import lombok.NonNull;
 import net.minecraft.core.component.DataComponents;

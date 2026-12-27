@@ -9,7 +9,7 @@
       {
         "amount": -0.1,
         "attribute": "vanillaplus:eating_time",
-        "id": "vanillaplus:trim_material_effect.resin",
+        "id": "minecraft:trim_material.resin",
         "operation": "add_multiplied_base"
       }
     ]

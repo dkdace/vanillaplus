@@ -51,4 +51,11 @@ public abstract class CreativeModeTabsMixin implements VPMixin<CreativeModeTabs>
                                                      CallbackInfo ci) {
         ingredients.accept(VPItems.SULFUR_POWDER.get());
     }
+
+    @Inject(method = "lambda$bootstrap$27", at = @At(value = "FIELD",
+            target = "Lnet/minecraft/world/item/Items;OMINOUS_TRIAL_KEY:Lnet/minecraft/world/item/Item;", opcode = Opcodes.GETSTATIC))
+    private static void addOminousTrialKeyFragmentToIngredients(CreativeModeTab.ItemDisplayParameters parameters, CreativeModeTab.Output ingredients,
+                                                                CallbackInfo ci) {
+        ingredients.accept(VPItems.OMINOUS_TRIAL_KEY_FRAGMENT.get());
+    }
 }

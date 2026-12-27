@@ -1,0 +1,107 @@
+{
+  "type": "minecraft:equipment",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "vanillaplus:equipment/trial_chamber/helmet"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "vanillaplus:equipment/trial_chamber/chestplate"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "vanillaplus:equipment/trial_chamber/leggings"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "vanillaplus:equipment/trial_chamber/boots"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "functions": [
+    {
+      "function": "minecraft:filtered",
+      "item_filter": {
+        "predicates": {
+          "minecraft:enchantments": [
+            {
+              "enchantments": "minecraft:protection"
+            }
+          ]
+        }
+      },
+      "on_pass": {
+        "function": "minecraft:set_components",
+        "components": {
+          "minecraft:trim": {
+            "material": "minecraft:iron",
+            "pattern": "minecraft:flow"
+          }
+        }
+      }
+    },
+    {
+      "function": "minecraft:filtered",
+      "item_filter": {
+        "predicates": {
+          "minecraft:enchantments": [
+            {
+              "enchantments": "minecraft:projectile_protection"
+            }
+          ]
+        }
+      },
+      "on_pass": {
+        "function": "minecraft:set_components",
+        "components": {
+          "minecraft:trim": {
+            "material": "minecraft:copper",
+            "pattern": "minecraft:flow"
+          }
+        }
+      }
+    },
+    {
+      "function": "minecraft:filtered",
+      "item_filter": {
+        "predicates": {
+          "minecraft:enchantments": [
+            {
+              "enchantments": "minecraft:fire_protection"
+            }
+          ]
+        }
+      },
+      "on_pass": {
+        "function": "minecraft:set_components",
+        "components": {
+          "minecraft:trim": {
+            "material": "minecraft:redstone",
+            "pattern": "minecraft:flow"
+          }
+        }
+      }
+    }
+  ],
+  "random_sequence": "vanillaplus:equipment/trial_chamber/armor_zombie"
+}

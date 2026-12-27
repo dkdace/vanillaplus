@@ -1,5 +1,6 @@
 package com.dace.vanillaplus.world.block;
 
+import com.dace.vanillaplus.data.config.block.SulfurConfig;
 import com.dace.vanillaplus.data.registryobject.VPParticleTypes;
 import lombok.NonNull;
 import net.minecraft.core.BlockPos;

@@ -3,7 +3,7 @@ package com.dace.vanillaplus.mixin.world.entity.npc.villager;
 import com.dace.vanillaplus.extension.world.item.trading.VPMerchantOffer;
 import com.dace.vanillaplus.extension.world.item.trading.VPTradeSet;
 import com.dace.vanillaplus.mixin.world.entity.MobMixin;
-import com.dace.vanillaplus.world.TradeSetOffer;
+import com.dace.vanillaplus.world.item.TradeSetOffer;
 import com.llamalad7.mixinextras.injector.v2.WrapWithCondition;
 import com.llamalad7.mixinextras.sugar.Local;
 import lombok.NonNull;
