@@ -1,6 +1,6 @@
 package com.dace.vanillaplus.mixin.world.entity.projectile;
 
-import com.dace.vanillaplus.world.entity.projectile.FireworkRocketConfig;
+import com.dace.vanillaplus.data.config.entity.FireworkRocketConfig;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import net.minecraft.world.entity.projectile.FireworkRocketEntity;
 import org.spongepowered.asm.mixin.Mixin;

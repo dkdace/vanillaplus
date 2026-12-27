@@ -1,7 +1,7 @@
 package com.dace.vanillaplus.mixin.world.entity.monster.breeze;
 
+import com.dace.vanillaplus.data.config.entity.BreezeConfig;
 import com.dace.vanillaplus.extension.VPMixin;
-import com.dace.vanillaplus.world.entity.monster.breeze.BreezeConfig;
 import com.llamalad7.mixinextras.sugar.Local;
 import net.minecraft.world.entity.monster.breeze.Breeze;
 import net.minecraft.world.entity.monster.breeze.Shoot;

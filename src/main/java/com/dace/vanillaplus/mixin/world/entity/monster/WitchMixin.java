@@ -1,10 +1,10 @@
 package com.dace.vanillaplus.mixin.world.entity.monster;
 
+import com.dace.vanillaplus.data.config.entity.RaiderConfig;
+import com.dace.vanillaplus.data.config.entity.WitchConfig;
 import com.dace.vanillaplus.data.registryobject.EntityConfigComponentTypes;
 import com.dace.vanillaplus.extension.world.entity.ai.goal.VPRangedAttackGoal;
 import com.dace.vanillaplus.mixin.world.entity.raid.RaiderMixin;
-import com.dace.vanillaplus.world.entity.monster.WitchConfig;
-import com.dace.vanillaplus.world.entity.raid.RaiderConfig;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;

@@ -1,7 +1,7 @@
 package com.dace.vanillaplus.mixin.world.entity.ai.attributes;
 
+import com.dace.vanillaplus.data.config.AttributeConfig;
 import com.dace.vanillaplus.extension.VPConfigurable;
-import com.dace.vanillaplus.world.entity.AttributeConfig;
 import net.minecraft.world.entity.ai.attributes.RangedAttribute;
 import org.apache.commons.lang3.Validate;
 import org.jetbrains.annotations.Nullable;

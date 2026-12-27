@@ -1,7 +1,7 @@
 package com.dace.vanillaplus.extension.world.level.block.entity;
 
+import com.dace.vanillaplus.data.config.LootTableReward;
 import com.dace.vanillaplus.extension.VPMixin;
-import com.dace.vanillaplus.world.LootTableReward;
 import net.minecraft.world.RandomizableContainer;
 import net.minecraft.world.level.block.entity.RandomizableContainerBlockEntity;
 import org.jetbrains.annotations.Nullable;

@@ -1,8 +1,8 @@
 package com.dace.vanillaplus.extension.world.effect;
 
+import com.dace.vanillaplus.data.config.MobEffectConfig;
 import com.dace.vanillaplus.extension.VPConfigurable;
 import com.dace.vanillaplus.extension.VPMixin;
-import com.dace.vanillaplus.world.entity.MobEffectConfig;
 import lombok.NonNull;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraftforge.common.extensions.IForgeMobEffect;

@@ -1,6 +1,6 @@
 package com.dace.vanillaplus.mixin.world.entity.boss.enderdragon.phases;
 
-import com.dace.vanillaplus.world.entity.boss.enderdragon.EnderDragonConfig;
+import com.dace.vanillaplus.data.config.entity.EnderDragonConfig;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.boss.enderdragon.phases.DragonSittingAttackingPhase;

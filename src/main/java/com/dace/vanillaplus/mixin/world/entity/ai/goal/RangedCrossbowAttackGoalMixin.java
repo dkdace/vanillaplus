@@ -1,7 +1,7 @@
 package com.dace.vanillaplus.mixin.world.entity.ai.goal;
 
+import com.dace.vanillaplus.data.config.entity.CrossbowMobConfig;
 import com.dace.vanillaplus.extension.VPMixin;
-import com.dace.vanillaplus.world.entity.CrossbowMobConfig;
 import com.llamalad7.mixinextras.expression.Definition;
 import com.llamalad7.mixinextras.expression.Expression;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;

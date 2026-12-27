@@ -1,7 +1,7 @@
 package com.dace.vanillaplus.mixin.world.item;
 
-import com.dace.vanillaplus.world.item.CrossbowConfig;
-import com.dace.vanillaplus.world.item.ProjectileWeaponConfig;
+import com.dace.vanillaplus.data.config.item.CrossbowConfig;
+import com.dace.vanillaplus.data.config.item.ProjectileWeaponConfig;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import net.minecraft.world.item.CrossbowItem;
 import net.minecraft.world.item.Items;

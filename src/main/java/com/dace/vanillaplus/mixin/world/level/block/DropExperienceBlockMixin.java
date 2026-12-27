@@ -1,7 +1,7 @@
 package com.dace.vanillaplus.mixin.world.level.block;
 
+import com.dace.vanillaplus.data.config.block.BlockConfig;
 import com.dace.vanillaplus.data.registryobject.BlockConfigComponentTypes;
-import com.dace.vanillaplus.world.block.BlockConfig;
 import net.minecraft.util.valueproviders.IntProvider;
 import net.minecraft.world.level.block.DropExperienceBlock;
 import org.jetbrains.annotations.MustBeInvokedByOverriders;

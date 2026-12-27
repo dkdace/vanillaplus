@@ -1,7 +1,7 @@
 package com.dace.vanillaplus.data.registryobject;
 
 import com.dace.vanillaplus.data.StaticRegistry;
-import com.dace.vanillaplus.world.item.*;
+import com.dace.vanillaplus.data.config.item.*;
 import com.mojang.serialization.Codec;
 import lombok.NonNull;
 import lombok.experimental.UtilityClass;

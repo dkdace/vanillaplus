@@ -1,8 +1,8 @@
 package com.dace.vanillaplus.mixin.world.entity.monster.skeleton;
 
+import com.dace.vanillaplus.data.config.entity.SkeletonConfig;
 import com.dace.vanillaplus.data.registryobject.EntityConfigComponentTypes;
 import com.dace.vanillaplus.mixin.world.entity.monster.MonsterMixin;
-import com.dace.vanillaplus.world.entity.monster.skeleton.SkeletonConfig;
 import net.minecraft.world.entity.ai.goal.target.NearestAttackableTargetGoal;
 import net.minecraft.world.entity.monster.skeleton.AbstractSkeleton;
 import net.minecraft.world.entity.npc.villager.AbstractVillager;

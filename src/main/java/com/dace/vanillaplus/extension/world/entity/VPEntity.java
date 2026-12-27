@@ -1,8 +1,8 @@
 package com.dace.vanillaplus.extension.world.entity;
 
 import com.dace.vanillaplus.data.VPDataComponentMap;
+import com.dace.vanillaplus.data.config.entity.EntityConfig;
 import com.dace.vanillaplus.extension.VPMixin;
-import com.dace.vanillaplus.world.entity.EntityConfig;
 import lombok.NonNull;
 import net.minecraft.core.TypedInstance;
 import net.minecraft.world.entity.Entity;

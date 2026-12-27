@@ -1,10 +1,10 @@
 package com.dace.vanillaplus.mixin.world.level.block;
 
 import com.dace.vanillaplus.data.VPDataComponentMap;
+import com.dace.vanillaplus.data.config.block.BlockConfig;
 import com.dace.vanillaplus.extension.world.effect.VPMobEffect;
 import com.dace.vanillaplus.extension.world.level.block.VPBlock;
 import com.dace.vanillaplus.util.IdentifierUtil;
-import com.dace.vanillaplus.world.block.BlockConfig;
 import lombok.NonNull;
 import net.minecraft.core.BlockPos;
 import net.minecraft.resources.Identifier;

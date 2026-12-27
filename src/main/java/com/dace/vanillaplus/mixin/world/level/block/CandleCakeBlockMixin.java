@@ -1,6 +1,6 @@
 package com.dace.vanillaplus.mixin.world.level.block;
 
-import com.dace.vanillaplus.world.item.FireChargeConfig;
+import com.dace.vanillaplus.data.config.item.FireChargeConfig;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import net.minecraft.world.level.block.CandleCakeBlock;
 import org.spongepowered.asm.mixin.Mixin;

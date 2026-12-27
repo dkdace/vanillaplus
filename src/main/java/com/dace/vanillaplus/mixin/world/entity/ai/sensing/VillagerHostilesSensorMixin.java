@@ -1,7 +1,7 @@
 package com.dace.vanillaplus.mixin.world.entity.ai.sensing;
 
+import com.dace.vanillaplus.data.config.entity.NpcConfig;
 import com.dace.vanillaplus.extension.VPMixin;
-import com.dace.vanillaplus.world.entity.npc.NpcConfig;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;

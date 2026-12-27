@@ -1,8 +1,8 @@
 package com.dace.vanillaplus.mixin.world.level.block.entity;
 
 import com.dace.vanillaplus.data.VPTags;
+import com.dace.vanillaplus.data.config.block.PotentSulfurConfig;
 import com.dace.vanillaplus.extension.world.level.block.entity.VPPotentSulfurBlockEntity;
-import com.dace.vanillaplus.world.block.PotentSulfurConfig;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import lombok.NonNull;

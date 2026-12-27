@@ -1,8 +1,8 @@
 package com.dace.vanillaplus.mixin.world.entity.projectile.arrow;
 
+import com.dace.vanillaplus.data.config.item.ProjectileWeaponConfig;
 import com.dace.vanillaplus.extension.world.entity.VPLivingEntity;
 import com.dace.vanillaplus.mixin.world.entity.projectile.ProjectileMixin;
-import com.dace.vanillaplus.world.item.ProjectileWeaponConfig;
 import com.llamalad7.mixinextras.expression.Definition;
 import com.llamalad7.mixinextras.expression.Expression;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;

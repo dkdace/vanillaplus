@@ -1,8 +1,8 @@
 package com.dace.vanillaplus.mixin.world.entity.monster.piglin;
 
+import com.dace.vanillaplus.data.config.entity.CrossbowMobConfig;
 import com.dace.vanillaplus.extension.VPMixin;
 import com.dace.vanillaplus.extension.world.item.enchantment.VPEnchantment;
-import com.dace.vanillaplus.world.entity.CrossbowMobConfig;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import com.llamalad7.mixinextras.sugar.Local;

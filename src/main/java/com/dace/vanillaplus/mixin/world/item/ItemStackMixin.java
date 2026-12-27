@@ -1,5 +1,6 @@
 package com.dace.vanillaplus.mixin.world.item;
 
+import com.dace.vanillaplus.data.config.item.ProjectileWeaponConfig;
 import com.dace.vanillaplus.data.registryobject.BlockConfigComponentTypes;
 import com.dace.vanillaplus.data.registryobject.VPDataComponentTypes;
 import com.dace.vanillaplus.data.registryobject.VPEnchantmentEffectComponentTypes;
@@ -8,7 +9,6 @@ import com.dace.vanillaplus.extension.world.item.alchemy.VPPotion;
 import com.dace.vanillaplus.extension.world.item.equipment.trim.VPTrimMaterial;
 import com.dace.vanillaplus.extension.world.level.block.VPBlock;
 import com.dace.vanillaplus.util.DynamicComponent;
-import com.dace.vanillaplus.world.item.ProjectileWeaponConfig;
 import com.dace.vanillaplus.world.item.component.ExtraFood;
 import com.dace.vanillaplus.world.item.enchantment.RepairWithItem;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;

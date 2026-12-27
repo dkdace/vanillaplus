@@ -1,9 +1,9 @@
 package com.dace.vanillaplus.extension.world.item;
 
 import com.dace.vanillaplus.data.VPDataComponentMap;
+import com.dace.vanillaplus.data.config.item.ItemConfig;
 import com.dace.vanillaplus.extension.VPConfigurable;
 import com.dace.vanillaplus.extension.VPMixin;
-import com.dace.vanillaplus.world.item.ItemConfig;
 import lombok.NonNull;
 import net.minecraft.world.item.Item;
 import net.minecraftforge.common.extensions.IForgeItem;

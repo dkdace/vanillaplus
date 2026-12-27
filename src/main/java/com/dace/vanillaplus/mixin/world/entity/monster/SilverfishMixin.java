@@ -1,9 +1,9 @@
 package com.dace.vanillaplus.mixin.world.entity.monster;
 
+import com.dace.vanillaplus.data.config.entity.SilverfishConfig;
 import com.dace.vanillaplus.data.registryobject.EntityConfigComponentTypes;
 import com.dace.vanillaplus.extension.world.entity.monster.VPSilverfish;
 import com.dace.vanillaplus.mixin.world.entity.ai.goal.RandomStrollGoalMixin;
-import com.dace.vanillaplus.world.entity.monster.SilverfishConfig;
 import lombok.Getter;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.Entity;

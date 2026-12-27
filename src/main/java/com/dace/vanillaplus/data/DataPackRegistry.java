@@ -1,15 +1,11 @@
 package com.dace.vanillaplus.data;
 
+import com.dace.vanillaplus.data.config.*;
+import com.dace.vanillaplus.data.config.block.BlockConfig;
+import com.dace.vanillaplus.data.config.entity.EntityConfig;
+import com.dace.vanillaplus.data.config.item.ItemConfig;
 import com.dace.vanillaplus.extension.VPConfigurable;
 import com.dace.vanillaplus.util.IdentifierUtil;
-import com.dace.vanillaplus.world.LootTableReward;
-import com.dace.vanillaplus.world.block.BlockConfig;
-import com.dace.vanillaplus.world.entity.AttributeConfig;
-import com.dace.vanillaplus.world.entity.EntityConfig;
-import com.dace.vanillaplus.world.entity.MobEffectConfig;
-import com.dace.vanillaplus.world.entity.raid.RaidWave;
-import com.dace.vanillaplus.world.item.ItemConfig;
-import com.dace.vanillaplus.world.item.PotionConfig;
 import com.mojang.logging.LogUtils;
 import com.mojang.serialization.Codec;
 import lombok.NonNull;

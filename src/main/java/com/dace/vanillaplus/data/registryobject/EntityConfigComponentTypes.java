@@ -1,23 +1,9 @@
 package com.dace.vanillaplus.data.registryobject;
 
 import com.dace.vanillaplus.data.StaticRegistry;
-import com.dace.vanillaplus.world.entity.CrossbowMobConfig;
-import com.dace.vanillaplus.world.entity.animal.golem.IronGolemConfig;
-import com.dace.vanillaplus.world.entity.boss.enderdragon.EnderDragonConfig;
-import com.dace.vanillaplus.world.entity.config.ConditionalModifierList;
-import com.dace.vanillaplus.world.entity.config.MobEffectModifier;
-import com.dace.vanillaplus.world.entity.decoration.ArmorStandConfig;
-import com.dace.vanillaplus.world.entity.monster.RavagerConfig;
-import com.dace.vanillaplus.world.entity.monster.SilverfishConfig;
-import com.dace.vanillaplus.world.entity.monster.WitchConfig;
-import com.dace.vanillaplus.world.entity.monster.breeze.BreezeConfig;
-import com.dace.vanillaplus.world.entity.monster.cubemob.SlimeConfig;
-import com.dace.vanillaplus.world.entity.monster.cubemob.SulfurCubeConfig;
-import com.dace.vanillaplus.world.entity.monster.skeleton.SkeletonConfig;
-import com.dace.vanillaplus.world.entity.npc.NpcConfig;
-import com.dace.vanillaplus.world.entity.npc.villager.VillagerConfig;
-import com.dace.vanillaplus.world.entity.projectile.FireworkRocketConfig;
-import com.dace.vanillaplus.world.entity.raid.RaiderConfig;
+import com.dace.vanillaplus.data.config.entity.*;
+import com.dace.vanillaplus.data.config.entity.modifier.ConditionalModifierList;
+import com.dace.vanillaplus.data.config.entity.modifier.MobEffectModifier;
 import com.mojang.serialization.Codec;
 import lombok.NonNull;
 import lombok.experimental.UtilityClass;

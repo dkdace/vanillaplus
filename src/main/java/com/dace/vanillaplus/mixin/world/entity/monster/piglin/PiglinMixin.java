@@ -1,7 +1,7 @@
 package com.dace.vanillaplus.mixin.world.entity.monster.piglin;
 
+import com.dace.vanillaplus.data.config.entity.CrossbowMobConfig;
 import com.dace.vanillaplus.mixin.world.entity.monster.MonsterMixin;
-import com.dace.vanillaplus.world.entity.CrossbowMobConfig;
 import net.minecraft.world.entity.monster.piglin.Piglin;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

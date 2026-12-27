@@ -1,6 +1,6 @@
 package com.dace.vanillaplus.mixin.client.gui.screens.inventory;
 
-import com.dace.vanillaplus.world.block.AnvilConfig;
+import com.dace.vanillaplus.data.config.block.AnvilConfig;
 import com.llamalad7.mixinextras.expression.Definition;
 import com.llamalad7.mixinextras.expression.Expression;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;

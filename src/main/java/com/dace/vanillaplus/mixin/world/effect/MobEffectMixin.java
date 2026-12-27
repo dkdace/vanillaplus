@@ -1,7 +1,7 @@
 package com.dace.vanillaplus.mixin.world.effect;
 
+import com.dace.vanillaplus.data.config.MobEffectConfig;
 import com.dace.vanillaplus.extension.world.effect.VPMobEffect;
-import com.dace.vanillaplus.world.entity.MobEffectConfig;
 import lombok.NonNull;
 import net.minecraft.core.Holder;
 import net.minecraft.server.level.ServerLevel;

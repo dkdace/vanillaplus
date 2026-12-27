@@ -1,7 +1,7 @@
 package com.dace.vanillaplus.mixin.client.gui.screens.inventory;
 
+import com.dace.vanillaplus.data.config.block.BrewingStandConfig;
 import com.dace.vanillaplus.extension.world.inventory.VPBrewingStandMenu;
-import com.dace.vanillaplus.world.block.BrewingStandConfig;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import net.minecraft.client.gui.screens.inventory.BrewingStandScreen;
 import net.minecraft.world.inventory.BrewingStandMenu;

@@ -1,7 +1,7 @@
 package com.dace.vanillaplus.mixin.world.entity.monster.cubemob;
 
+import com.dace.vanillaplus.data.config.entity.SlimeConfig;
 import com.dace.vanillaplus.data.registryobject.EntityConfigComponentTypes;
-import com.dace.vanillaplus.world.entity.monster.cubemob.SlimeConfig;
 import net.minecraft.world.entity.EntitySpawnReason;
 import net.minecraft.world.entity.ai.goal.target.NearestAttackableTargetGoal;
 import net.minecraft.world.entity.monster.cubemob.Slime;

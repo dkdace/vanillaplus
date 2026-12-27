@@ -1,7 +1,7 @@
 package com.dace.vanillaplus.mixin.world.item.alchemy;
 
+import com.dace.vanillaplus.data.config.PotionConfig;
 import com.dace.vanillaplus.extension.world.item.alchemy.VPPotion;
-import com.dace.vanillaplus.world.item.PotionConfig;
 import lombok.NonNull;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.item.alchemy.Potion;
